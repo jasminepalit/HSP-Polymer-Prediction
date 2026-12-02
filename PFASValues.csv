@@ -1,0 +1,15 @@
+SMILES|Predicted_dD|Predicted_DP|Predicted_dH
+FC(F)(C(F)(F)C(=O)O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F|16.30|7.18|9.92
+FC(F)(C(F)(F)S(=O)(=O)O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F|16.38|7.12|9.16
+OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F|16.38|7.34|9.90
+C(C(C(C(F)(F)S(=O)(=O)O)(F)F)(F)F)(C(C(F)(F)F)(F)F)(F)F|16.37|6.76|9.11
+OS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F|15.56|8.34|9.03
+C(=O)(C(C(F)(F)F)(OC(C(C(F)(F)F)(F)F)(F)F)F)O|15.77|8.97|10.71
+FC(C(=O)O)=C|17.50|9.12|10.47
+OCC(F)(F)F|15.83|8.99|10.35
+OC(C(F)(F)F)C(F)(F)F|16.60|6.81|10.54
+FC(F)(F)CCC(O)CC(F)(F)F|17.37|10.19|9.83
+OC(=O)C(F)(F)F|16.10|9.67|10.53
+CCCC(=O)C1=CC=C(C=C1)F|19.88|10.05|5.44
+COC1=CC=C(C=C1)F|19.92|9.31|6.05
+C=COC(=O)C(F)(F)F|17.49|8.07|8.60
