@@ -1,9 +1,9 @@
 import random
-import make_dot_plot as dot
+import Prediction_Scripts.make_dot_plot as dot
 
-import predict_hsp as hsp
+import Prediction_Scripts.predict_hsp as hsp
 import pandas as pd
-import plot_carbons as pl
+import Prediction_Scripts.plot_carbons as pl
 
 # Groups sourced: https://www.masterorganicchemistry.com/2010/10/06/functional-groups-organic-chemistry/#six
 

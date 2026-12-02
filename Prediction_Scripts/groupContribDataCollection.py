@@ -1,5 +1,5 @@
 import pandas as pd
-import groupContrib as gc
+import Prediction_Scripts.groupContrib as gc
 
 verbose = True
 data = pd.read_csv("HSPFind/VaultedParametersDonAcc.csv", delimiter = "|")

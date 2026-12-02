@@ -1,5 +1,5 @@
 import pandas as pd
-import make_dot_plot as dot
+import Prediction_Scripts.make_dot_plot as dot
 
 all_data = pd.read_csv('Data/PLGA_Predictions_100_shuffles.csv')
 

@@ -1,4 +1,4 @@
-import predict_hsp as hsp
+import Prediction_Scripts.predict_hsp as hsp
 # smiles = ["CCO", "CCN", "HCl"]
 # smiles = [
 # 'FC(F)(C(F)(F)C(=O)O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F',

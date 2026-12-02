@@ -50,7 +50,7 @@ from mordred import Calculator, descriptors
 
 # Your existing first-order group contribution implementation.
 # groupContrib.py provides predict_hsp_first_order().
-import groupContrib as gc
+import Prediction_Scripts.groupContrib as gc
 
 
 SCRIPT_DIR = Path(__file__).resolve().parent
